@@ -1,0 +1,41 @@
+"use client";
+
+import { Canvas, useFrame, useThree } from "@react-three/fiber";
+import { Physics, useBox, useCompoundBody, useSphericalJoint, RigidBody, CuboidCollider, RapierRigidBody } from "@react-three/rapier";
+import { Environment, Lightformer, PerspectiveCamera, RoundedBox, useTexture, RenderTexture, Text } from "@react-three/drei";
+import { useRef, useMemo, useState } from "react";
+import * as THREE from "three";
+import { SITE_CONFIG } from "@/app/data";
+
+// ... Texture/Visual Component ...
+function CardTexture() {
+    return (
+        <RenderTexture attach="map" anisotropy={16}>
+             <color attach="background" args={['#fff']} />
+             {/* ... HTML-like content via Drei Text or just pure 3D content ... */}
+             {/* Text and layout matching the screenshot */}
+        </RenderTexture>
+    )
+}
+
+function Card() {
+    // Rigid Body Logic
+    // Joint Logic
+    // Mesh
+}
+
+function Band() {
+    // The "rope" simulation
+    // Usually a series of small rigid bodies or a soft body (but soft body is hard in web)
+    // Detailed "curve" drawing based on points.
+}
+
+export default function IDCardScene() {
+    return (
+        <div className="h-[400px] w-full relative z-10 w-full max-w-[42rem] mx-auto">
+            <Canvas hollows camera={{ position: [0, 0, 15], fov: 25 }}>
+               {/* Lights, Physics, Scene */}
+            </Canvas>
+        </div>
+    )
+}
